@@ -1,0 +1,208 @@
+{
+  "Cardiology": [
+    {
+      "name": "Hypertension",
+      "symptoms": ["headache", "dizziness", "chest pain", "shortness of breath", "fatigue"],
+      "description": "High blood pressure that can lead to serious health complications if left untreated.",
+      "cure": "Lifestyle changes including diet modification, regular exercise, stress management, and prescribed medications like ACE inhibitors or beta-blockers."
+    },
+    {
+      "name": "Coronary Artery Disease",
+      "symptoms": ["chest pain", "shortness of breath", "fatigue", "heart palpitations", "sweating"],
+      "description": "Reduced blood flow to the heart due to plaque buildup in coronary arteries.",
+      "cure": "Medications (statins, aspirin), lifestyle modifications, angioplasty, or coronary artery bypass surgery in severe cases."
+    },
+    {
+      "name": "Heart Failure",
+      "symptoms": ["shortness of breath", "fatigue", "swelling in legs", "rapid heartbeat", "cough"],
+      "description": "A chronic condition where the heart doesn't pump blood as well as it should.",
+      "cure": "Medications (diuretics, ACE inhibitors), lifestyle changes, and in severe cases, devices or heart transplant."
+    }
+  ],
+  "Neurology": [
+    {
+      "name": "Migraine",
+      "symptoms": ["severe headache", "nausea", "sensitivity to light", "sensitivity to sound", "visual disturbances"],
+      "description": "A neurological condition characterized by intense, debilitating headaches.",
+      "cure": "Pain relief medications, preventive medications, lifestyle changes, avoiding triggers, and stress management."
+    },
+    {
+      "name": "Epilepsy",
+      "symptoms": ["seizures", "temporary confusion", "staring spells", "uncontrollable jerking", "loss of consciousness"],
+      "description": "A neurological disorder marked by recurrent seizures due to abnormal brain activity.",
+      "cure": "Anti-seizure medications, dietary therapy, surgery in some cases, and vagus nerve stimulation."
+    },
+    {
+      "name": "Parkinson's Disease",
+      "symptoms": ["tremor", "slow movement", "rigid muscles", "impaired balance", "speech changes"],
+      "description": "A progressive nervous system disorder affecting movement.",
+      "cure": "Medications to increase dopamine levels, physical therapy, and in some cases, deep brain stimulation surgery."
+    },
+    {
+      "name": "Multiple Sclerosis",
+      "symptoms": ["numbness", "weakness", "vision problems", "fatigue", "difficulty walking"],
+      "description": "An autoimmune disease affecting the central nervous system.",
+      "cure": "Disease-modifying therapies, corticosteroids for flare-ups, physical therapy, and symptom management."
+    }
+  ],
+  "Dermatology": [
+    {
+      "name": "Eczema",
+      "symptoms": ["itchy skin", "red rash", "dry skin", "skin inflammation", "cracked skin"],
+      "description": "A condition that makes your skin red and itchy, commonly found in children.",
+      "cure": "Moisturizers, topical corticosteroids, antihistamines, avoiding triggers, and in severe cases, immunosuppressants."
+    },
+    {
+      "name": "Psoriasis",
+      "symptoms": ["red patches", "silvery scales", "dry skin", "itching", "burning sensation"],
+      "description": "An autoimmune condition that causes rapid skin cell buildup.",
+      "cure": "Topical treatments, phototherapy, systemic medications, and biologic drugs for severe cases."
+    },
+    {
+      "name": "Acne",
+      "symptoms": ["pimples", "blackheads", "whiteheads", "oily skin", "scarring"],
+      "description": "A skin condition occurring when hair follicles become plugged with oil and dead skin cells.",
+      "cure": "Topical retinoids, antibiotics, benzoyl peroxide, hormonal treatments, and proper skincare routine."
+    }
+  ],
+  "Infectious Diseases": [
+    {
+      "name": "Influenza",
+      "symptoms": ["fever", "cough", "sore throat", "body aches", "fatigue", "headache"],
+      "description": "A viral infection that attacks the respiratory system.",
+      "cure": "Rest, fluids, antiviral medications if taken early, pain relievers, and annual flu vaccination for prevention."
+    },
+    {
+      "name": "Tuberculosis",
+      "symptoms": ["persistent cough", "chest pain", "coughing blood", "fatigue", "weight loss", "night sweats"],
+      "description": "A bacterial infection that primarily affects the lungs.",
+      "cure": "Long-term antibiotic treatment (6-9 months) with multiple medications, directly observed therapy."
+    },
+    {
+      "name": "Malaria",
+      "symptoms": ["fever", "chills", "sweating", "headache", "nausea", "fatigue"],
+      "description": "A mosquito-borne disease caused by parasites.",
+      "cure": "Antimalarial medications (chloroquine, artemisinin-based therapy), prevention through mosquito control."
+    }
+  ],
+  "Gastroenterology": [
+    {
+      "name": "Gastroesophageal Reflux Disease (GERD)",
+      "symptoms": ["heartburn", "chest pain", "difficulty swallowing", "regurgitation", "chronic cough"],
+      "description": "A chronic condition where stomach acid frequently flows back into the esophagus.",
+      "cure": "Antacids, proton pump inhibitors, H2 blockers, lifestyle changes, and in severe cases, surgery."
+    },
+    {
+      "name": "Irritable Bowel Syndrome (IBS)",
+      "symptoms": ["abdominal pain", "bloating", "diarrhea", "constipation", "gas"],
+      "description": "A common disorder affecting the large intestine.",
+      "cure": "Dietary changes, fiber supplements, probiotics, stress management, and medications for specific symptoms."
+    },
+    {
+      "name": "Crohn's Disease",
+      "symptoms": ["diarrhea", "abdominal pain", "weight loss", "fatigue", "blood in stool"],
+      "description": "An inflammatory bowel disease causing inflammation of the digestive tract.",
+      "cure": "Anti-inflammatory drugs, immune system suppressors, biologics, antibiotics, and surgery if necessary."
+    }
+  ],
+  "Respiratory": [
+    {
+      "name": "Asthma",
+      "symptoms": ["shortness of breath", "wheezing", "chest tightness", "coughing", "difficulty breathing"],
+      "description": "A condition in which airways narrow and swell, producing extra mucus.",
+      "cure": "Inhaled corticosteroids, bronchodilators, leukotriene modifiers, avoiding triggers, and action plan."
+    },
+    {
+      "name": "Chronic Obstructive Pulmonary Disease (COPD)",
+      "symptoms": ["shortness of breath", "chronic cough", "wheezing", "chest tightness", "fatigue"],
+      "description": "A group of lung diseases that block airflow and make breathing difficult.",
+      "cure": "Bronchodilators, inhaled steroids, oxygen therapy, pulmonary rehabilitation, and smoking cessation."
+    },
+    {
+      "name": "Pneumonia",
+      "symptoms": ["cough", "fever", "chest pain", "shortness of breath", "fatigue"],
+      "description": "An infection that inflames air sacs in one or both lungs.",
+      "cure": "Antibiotics for bacterial pneumonia, antiviral for viral, rest, fluids, and oxygen therapy if needed."
+    }
+  ],
+  "Endocrinology": [
+    {
+      "name": "Type 2 Diabetes",
+      "symptoms": ["increased thirst", "frequent urination", "fatigue", "blurred vision", "slow healing wounds"],
+      "description": "A chronic condition affecting how the body processes blood sugar.",
+      "cure": "Lifestyle changes, metformin, insulin therapy, blood sugar monitoring, and regular exercise."
+    },
+    {
+      "name": "Hypothyroidism",
+      "symptoms": ["fatigue", "weight gain", "cold sensitivity", "dry skin", "constipation"],
+      "description": "A condition where the thyroid gland doesn't produce enough hormones.",
+      "cure": "Daily thyroid hormone replacement therapy (levothyroxine), regular monitoring."
+    },
+    {
+      "name": "Hyperthyroidism",
+      "symptoms": ["weight loss", "rapid heartbeat", "nervousness", "sweating", "irritability"],
+      "description": "A condition where the thyroid produces too much hormone.",
+      "cure": "Anti-thyroid medications, radioactive iodine, beta blockers, or thyroid surgery."
+    }
+  ],
+  "Rheumatology": [
+    {
+      "name": "Rheumatoid Arthritis",
+      "symptoms": ["joint pain", "joint swelling", "stiffness", "fatigue", "fever"],
+      "description": "An autoimmune disorder causing chronic inflammation of joints.",
+      "cure": "DMARDs, biologics, NSAIDs, corticosteroids, physical therapy, and joint protection strategies."
+    },
+    {
+      "name": "Osteoarthritis",
+      "symptoms": ["joint pain", "stiffness", "loss of flexibility", "grating sensation", "bone spurs"],
+      "description": "A degenerative joint disease caused by wear and tear of cartilage.",
+      "cure": "Pain relievers, NSAIDs, physical therapy, weight management, joint injections, and joint replacement surgery."
+    },
+    {
+      "name": "Lupus",
+      "symptoms": ["fatigue", "joint pain", "skin rash", "fever", "kidney problems"],
+      "description": "A systemic autoimmune disease affecting multiple organs.",
+      "cure": "NSAIDs, antimalarials, corticosteroids, immunosuppressants, and lifestyle modifications."
+    }
+  ],
+  "Psychiatry": [
+    {
+      "name": "Depression",
+      "symptoms": ["persistent sadness", "loss of interest", "fatigue", "sleep changes", "difficulty concentrating"],
+      "description": "A mood disorder causing persistent feelings of sadness and loss of interest.",
+      "cure": "Antidepressants, psychotherapy (CBT), lifestyle changes, and support groups."
+    },
+    {
+      "name": "Anxiety Disorder",
+      "symptoms": ["excessive worry", "restlessness", "rapid heartbeat", "difficulty concentrating", "sleep problems"],
+      "description": "A mental health disorder characterized by excessive fear and worry.",
+      "cure": "Anti-anxiety medications, cognitive behavioral therapy, relaxation techniques, and lifestyle modifications."
+    },
+    {
+      "name": "Bipolar Disorder",
+      "symptoms": ["mood swings", "extreme energy", "depression", "impulsive behavior", "sleep changes"],
+      "description": "A mental disorder causing extreme mood swings including emotional highs and lows.",
+      "cure": "Mood stabilizers, antipsychotics, antidepressants, psychotherapy, and lifestyle management."
+    }
+  ],
+  "Nephrology": [
+    {
+      "name": "Chronic Kidney Disease",
+      "symptoms": ["fatigue", "swelling in legs", "nausea", "loss of appetite", "difficulty concentrating"],
+      "description": "Gradual loss of kidney function over time.",
+      "cure": "Blood pressure medications, diabetes management, dietary changes, dialysis, or kidney transplant in advanced stages."
+    },
+    {
+      "name": "Kidney Stones",
+      "symptoms": ["severe pain", "blood in urine", "nausea", "frequent urination", "fever"],
+      "description": "Hard deposits of minerals and salts forming inside kidneys.",
+      "cure": "Pain relievers, drinking lots of water, medical procedures like shock wave lithotripsy, or surgery for large stones."
+    },
+    {
+      "name": "Urinary Tract Infection (UTI)",
+      "symptoms": ["burning sensation during urination", "frequent urination", "cloudy urine", "pelvic pain", "strong-smelling urine"],
+      "description": "An infection in any part of the urinary system.",
+      "cure": "Antibiotics, drinking plenty of water, cranberry supplements, and proper hygiene."
+    }
+  ]
+}
